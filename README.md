@@ -1,9 +1,3 @@
-To understand the data science job market, I asked the following:
-
-Do more skills get you better pay?
-What’s the salary for data jobs in different regions?
-What are the top skills of data professionals?
-What’s the pay for the top 10 skills?
 
 # Data Job Analysis
 ## Inroduction
